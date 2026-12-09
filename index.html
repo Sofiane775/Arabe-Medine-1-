@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr" data-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Arabe Médine — Apprendre l'arabe avec la méthode de Médine</title>
+  <meta name="description" content="Application gratuite pour apprendre l'arabe en suivant la progression des 3 tomes de Médine : leçons, vocabulaire, audio, exercices et révision espacée.">
+  <meta name="theme-color" content="#0e6b4f">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-naskh-arabic@5/arabic-400.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-naskh-arabic@5/arabic-700.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/amiri@5/arabic-700.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@5/index.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#app">Aller au contenu</a>
+  <header class="topbar">
+    <div class="topbar-in">
+      <a class="brand" href="#/" aria-label="Accueil">
+        <img src="icon.svg" alt="" width="34" height="34">
+        <span class="brand-txt"><b>Arabe Médine</b><span lang="ar" dir="rtl">تَعَلَّمِ الْعَرَبِيَّةَ</span></span>
+      </a>
+      <nav class="topnav" aria-label="Navigation principale">
+        <a href="#/" data-nav="home">Parcours</a>
+        <a href="#/alphabet" data-nav="alphabet">Alphabet</a>
+        <a href="#/review" data-nav="review">Révision</a>
+        <a href="#/jeux" data-nav="jeux">Jeux</a>
+        <a href="#/dico" data-nav="dico">Dictionnaire</a>
+        <a href="#/settings" data-nav="settings">Réglages</a>
+      </nav>
+      <div class="chips" aria-label="Statistiques">
+        <span class="chip" title="Jours d'affilée"><span aria-hidden="true">🔥</span><b id="stat-streak">0</b></span>
+        <span class="chip" title="Points d'expérience"><span aria-hidden="true">⭐</span><b id="stat-xp">0</b></span>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="container" tabindex="-1"></main>
+
+  <nav class="bottomnav" aria-label="Navigation">
+    <a href="#/" data-nav="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Parcours</span></a>
+    <a href="#/review" data-nav="review"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="13" height="14" rx="2"/><path d="M8 3h11a2 2 0 0 1 2 2v12"/></svg><span>Révision</span></a>
+    <a href="#/jeux" data-nav="jeux"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10.5v4M5 12.5h4"/><circle cx="16" cy="11.5" r=".6"/><circle cx="18" cy="13.5" r=".6"/></svg><span>Jeux</span></a>
+    <a href="#/dico" data-nav="dico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7M8 11h5"/></svg><span>Dico</span></a>
+    <a href="#/settings" data-nav="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg><span>Réglages</span></a>
+  </nav>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <noscript><p class="container">Cette application a besoin de JavaScript pour fonctionner.</p></noscript>
+
+  <script src="alphabet.js"></script>
+  <script src="tome1.js"></script>
+  <script src="tome2.js"></script>
+  <script src="tome3.js"></script>
+  <script src="dictionnaire.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
